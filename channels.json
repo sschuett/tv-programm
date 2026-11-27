@@ -1,0 +1,15 @@
+[
+  {"id": "ard",  "xmltv": "DasErste.de@SD",                "name": "Das Erste",  "short": "Erste", "c": "#2747e0", "f": "#fff"},
+  {"id": "zdf",  "xmltv": "ZDF.de@SD",                     "name": "ZDF",        "short": "ZDF",   "c": "#e8202a", "f": "#fff"},
+  {"id": "rtl",  "xmltv": "RTL.de@SD",                     "name": "RTL",        "short": "RTL",   "c": "#f2c600", "f": "#0a1450"},
+  {"id": "sat1", "xmltv": "SAT1.de@SD",                    "name": "SAT.1",      "short": "SAT.1", "c": "#12b84a", "f": "#0a1450"},
+  {"id": "pro7", "xmltv": "ProSieben.de@SD",               "name": "ProSieben",  "short": "Pro7",  "c": "#d42bb3", "f": "#fff"},
+  {"id": "vox",  "xmltv": "VOX.de@SD",                     "name": "VOX",        "short": "VOX",   "c": "#13b5d1", "f": "#0a1450"},
+  {"id": "k1",   "xmltv": "kabeleins.de@SD",               "name": "kabel eins", "short": "kab.1", "c": "#2747e0", "f": "#fff"},
+  {"id": "rtl2", "xmltv": "RTLZwei.de@SD",                 "name": "RTLZWEI",    "short": "RTL2",  "c": "#e8202a", "f": "#fff"},
+  {"id": "arte", "xmltv": "arte.de@SD",                    "name": "arte",       "short": "arte",  "c": "#f2c600", "f": "#0a1450"},
+  {"id": "3sat", "xmltv": "3sat.de@SD",                    "name": "3sat",       "short": "3sat",  "c": "#12b84a", "f": "#0a1450"},
+  {"id": "wdr",  "xmltv": "WDRFernsehen.de@Koln",          "name": "WDR",        "short": "WDR",   "c": "#13b5d1", "f": "#0a1450"},
+  {"id": "ndr",  "xmltv": "NDRFernsehen.de@Niedersachsen", "name": "NDR",        "short": "NDR",   "c": "#d42bb3", "f": "#fff"},
+  {"id": "ntv",  "xmltv": "ntv.de@SD",                     "name": "n-tv",       "short": "n-tv",  "c": "#e8202a", "f": "#fff"}
+]
