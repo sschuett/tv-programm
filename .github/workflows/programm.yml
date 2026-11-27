@@ -1,0 +1,41 @@
+name: Programm aktualisieren
+
+on:
+  schedule:
+    - cron: "20 1,7,13,19 * * *"   # viermal täglich (Uhrzeiten in UTC)
+  push:
+    branches: [main]
+  workflow_dispatch:                # manuell starten über den Tab "Actions"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Programmdaten laden und aufbereiten
+        run: python3 build_epg.py --out site
+
+      - name: App-Dateien dazulegen
+        run: cp index.html channels.json manifest.webmanifest icon-180.png icon-192.png icon-512.png site/
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
